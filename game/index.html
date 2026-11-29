@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Clash: Duel di Pasar Malam</title>
+<style>
+  /* Tokens: plum dusk, amber lantern light, ink. One gold accent for the meter. */
+  :root {
+    --plum: #241530;
+    --amber: #e8a33d;
+    --ink: #17101f;
+    --paper: #f7ead2;
+    --kira: #ff7a2f;
+    --bram: #2fd4c0;
+  }
+  html, body { margin: 0; padding: 0; overflow-x: clip; background: var(--ink); }
+  body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: "Trebuchet MS", Verdana, sans-serif;
+    color: var(--paper);
+  }
+  #wrap { width: min(1280px, 100vw); }
+  canvas {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: var(--plum);
+    cursor: default;
+  }
+  canvas:focus-visible { outline: 3px solid var(--amber); outline-offset: 2px; }
+  #note {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 14px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--paper);
+    opacity: 0.85;
+  }
+  #note b { color: var(--amber); }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720" tabindex="0" aria-label="Ember Clash, game tarung dua pemain"></canvas>
+  <div id="note">
+    <b>Pemain 1 (Kira):</b> A/D gerak, W lompat, S blok, F jab, G tendang, H jurus.
+    <b>Pemain 2 (Bram):</b> panah kiri/kanan gerak, panah atas lompat, panah bawah blok, Koma jab, Titik tendang, Garis Miring jurus.
+    Klik menu dengan mouse. R: tanding ulang. P: jeda. M: bisu.
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
