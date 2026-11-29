@@ -3,8 +3,7 @@
 // render is the game's own code at a chosen moment, not a composite.
 // The scenes are also reachable in normal play through ?shot=, and change
 // nothing about the versus or CPU modes.
-import { makeMatch, resetRound, stepMatch } from './engine.js';
-import { makeAi } from './ai.js';
+import { makeMatch, stepMatch } from './engine.js';
 import { startMove } from './fighter.js';
 
 function noopAudio() {
